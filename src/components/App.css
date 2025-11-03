@@ -1,0 +1,111 @@
+/* src/components/App.css */
+:root {
+  --bg: #f6f8fb;
+  --card: #ffffff;
+  --accent: #1e6fff;
+  --muted: #666;
+  --error: #c53030;
+  --success: #2f855a;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--bg);
+  margin: 0;
+  color: #222;
+}
+
+.app-container {
+  max-width: 900px;
+  margin: 36px auto;
+  padding: 0 16px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.form-card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(20,20,30,0.06);
+}
+
+.form-card h2 {
+  margin-top: 0;
+  color: var(--accent);
+}
+
+.form-row {
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-row label {
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.form-row input,
+.form-row select {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btn {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn:hover { opacity: 0.95; }
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid #ccc;
+  color: #333;
+}
+
+.error {
+  color: var(--error);
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+.success {
+  background: #e6f4ea;
+  border: 1px solid #c8e6d1;
+  color: var(--success);
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.learn-note {
+  margin-top: 18px;
+  padding: 16px;
+  background: rgba(30,111,255,0.05);
+  border-radius: 8px;
+  color: var(--muted);
+}
+.footer {
+  text-align: center;
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 13px;
+}
